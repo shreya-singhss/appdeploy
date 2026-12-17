@@ -1,1 +1,1 @@
-Git practical notes
+Git practical
